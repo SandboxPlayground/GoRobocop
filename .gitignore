@@ -22,3 +22,8 @@ _testmain.go
 *.exe
 *.test
 *.prof
+
+# Local build & coverage artifacts
+/bin/
+/gorobocop
+coverage.out
