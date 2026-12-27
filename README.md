@@ -1,5 +1,7 @@
 # GoRobocop
 
+[![CI](https://github.com/SandboxPlayground/GoRobocop/actions/workflows/ci.yml/badge.svg)](https://github.com/SandboxPlayground/GoRobocop/actions/workflows/ci.yml)
+
 A RuboCop-inspired static analyzer and safe `--autocorrect` CLI for Go, built directly on Go's `go/ast`, `go/parser`, `go/token`, and `go/format` packages.
 
 ## Features
